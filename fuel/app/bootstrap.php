@@ -15,7 +15,7 @@ require COREPATH.'bootstrap.php';
 
 // Add framework overload classes here
 \Autoloader::add_classes(array(
-	// Example: 'View' => APPPATH.'classes/myview.php',
+	'Database_Schema' => APPPATH.'classes/database/schema.php',
 ));
 
 // Register the autoloader

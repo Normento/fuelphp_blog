@@ -11,32 +11,31 @@
  */
 
 return array(
-	/**
-	 * -------------------------------------------------------------------------
-	 *  Default route
-	 * -------------------------------------------------------------------------
-	 *
-	 */
-
-	'_root_' => 'welcome/index',
-
-	/**
-	 * -------------------------------------------------------------------------
-	 *  Page not found
-	 * -------------------------------------------------------------------------
-	 *
-	 */
-
+	'_root_' => 'blog/index',
 	'_404_' => 'welcome/404',
 
-	/**
-	 * -------------------------------------------------------------------------
-	 *  Example for Presenter
-	 * -------------------------------------------------------------------------
-	 *
-	 *  A route for showing page using Presenter
-	 *
-	 */
+	// Blog public
+	'blog' => 'blog/index',
+	'blog/view/:slug' => 'blog/view/$1',
+	'blog/like/:id' => 'blog/like/$1',
+	'blog/comment/:id' => 'blog/comment/$1',
 
-	'hello(/:name)?' => array('welcome/hello', 'name' => 'hello'),
+	// Authentification
+	'auth/login' => 'auth/login',
+	'auth/register' => 'auth/register',
+	'auth/logout' => 'auth/logout',
+
+	// Admin
+	'admin' => 'admin/index',
+	'admin/categories' => 'admin/categories',
+	'admin/category/create' => 'admin/category_create',
+	'admin/category/edit/:id' => 'admin/category_edit/$1',
+	'admin/category/delete/:id' => 'admin/category_delete/$1',
+	'admin/articles' => 'admin/articles',
+	'admin/articles/create' => 'admin/article_create',
+	'admin/articles/edit/:id' => 'admin/article_edit/$1',
+	'admin/articles/delete/:id' => 'admin/article_delete/$1',
+	'admin/comments' => 'admin/comments',
+	'admin/comments/approve/:id' => 'admin/comment_approve/$1',
+	'admin/comments/delete/:id' => 'admin/comment_delete/$1',
 );

@@ -21,10 +21,17 @@
 
 return array(
 	'default' => array(
+		'type'       => 'pdo',
 		'connection' => array(
-			'dsn'      => 'mysql:host=localhost;dbname=fuel_dev',
-			'username' => 'root',
-			'password' => 'root',
+			'dsn'      => 'pgsql:host=localhost;port=5432;dbname=fuelphp_blog',
+			'username' => 'postgres',
+			'password' => 'admin',
 		),
+		'identifier' => '"',
+		'table_prefix' => '',
+		'charset' => NULL,
+		'enable_cache' => true,
+		'profiling' => false,
+		'driver' => 'pgsql',
 	),
 );
